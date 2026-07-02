@@ -1,0 +1,6 @@
+{
+  "name": "BioQuest",
+  "description": "Platform kuis biologi SMP berbasis game RPG interaktif dengan integrasi Gemini Pro & Groq LLM sebagai Game Master adaptif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
